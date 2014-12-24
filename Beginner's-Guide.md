@@ -77,7 +77,8 @@ That will give this file tree after execution:
 ```
 <rootFolder>
 ├── bower.json
-├── bower_components (create by a call to the install method, this folder contain all the souces load by bower, as normal)
+├── bower_components (create by a call to the install method,
+|          this folder contain all the souces load by bower, as normal)
 └── public
     ├── js
     |   └── vendor
