@@ -8,7 +8,7 @@
 | `commands.runMinR([string])`         | Execute the tool clean-bower-installer action without any call to bower. So only the file copy will be executed. Also, when the minimized file version exist, the tool will copy the file over the standard one, keeping the name specified in the bower.json file. <br/> As argument you can give the path to the bower.json file.|
 
 ## API function return
-All these method use "q", then they return promise. So you can use `then()`, `.finally()`, `.done()`. See the [q documentation](https://github.com/kriskowal/q/wiki/API-Reference#promise-methods) for more details about the use of promise.
+All these method use "q", then they return promise. So you can use `.then()`, `.finally()`, `.done()`. See the [q documentation](https://github.com/kriskowal/q/wiki/API-Reference#promise-methods) for more details about the use of promise.
 
 ## Examples
 For more examples about the use of the API or the CLI, look at the [test/test.js](https://github.com/ofrogon/cleanBowerInstaller/blob/defaultAction/test/test.js) file.
