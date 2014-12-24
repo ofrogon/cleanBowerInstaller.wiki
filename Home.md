@@ -20,7 +20,7 @@ npm install clean-bower-installer
 # Wiki Sections
 * [Beginner's Guide](https://github.com/ofrogon/cleanBowerInstaller/wiki/Beginner%27s-Guide)
 * [How modify the bower.json file](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file)
-* [How use the tool using command line (cli) ](https://github.com/ofrogon/cleanBowerInstaller/wiki/CLI-use)
+* [How use the tool using command line](https://github.com/ofrogon/cleanBowerInstaller/wiki/CLI-use)
 * [How use the tool using the Programmatic API](https://github.com/ofrogon/cleanBowerInstaller/wiki/API-use)
 
 * [Release notes](https://github.com/ofrogon/cleanBowerInstaller/wiki/Release-notes)
