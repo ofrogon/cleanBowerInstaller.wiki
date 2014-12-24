@@ -1,0 +1,1 @@
+[Return to Home page](https://github.com/ofrogon/cleanBowerInstaller/wiki)
