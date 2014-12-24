@@ -65,7 +65,7 @@ To ignore some files that a pattern include, you can specifies the files you wan
 
 **Important**: To ignore files, you can either list the path of the ignored files or you can use a pattern like `**/file.ext`.
 
-For example, see [Specifying files to ignore](#SFTI) in the Examples section.
+For example, see [Specifying files to ignore](https://github.com/ofrogon/cleanBowerInstaller/wiki/Exemples#specifying-files-to-ignore) in the Examples section.
 
 ### Exemple
 See the [exemple page](https://github.com/ofrogon/cleanBowerInstaller/wiki/Exemples) for exemple of this section.
