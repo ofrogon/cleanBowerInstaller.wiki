@@ -11,7 +11,7 @@
 All these method use "q", then they return promise. So you can use `.then()`, `.finally()`, `.done()`. See the [q documentation](https://github.com/kriskowal/q/wiki/API-Reference#promise-methods) for more details about the use of promise.
 
 ## Examples
-For more examples about the use of the API or the CLI, look at the [test/test.js](https://github.com/ofrogon/cleanBowerInstaller/blob/defaultAction/test/test.js) file.
+For more examples about the use of the API or the CLI, look at the [test/test.js](https://github.com/ofrogon/cleanBowerInstaller/blob/master/test/test.js) file.
 ```
 var cbi = require("../bin/clean-bower-installer");
 
