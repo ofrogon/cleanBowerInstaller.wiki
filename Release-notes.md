@@ -34,5 +34,6 @@
 
 # Incoming
 * Option to remove the bower folder after use. (Target version: 0.0.8).
+* Asynchronous versions of the API methods.
 * Add test for the tool (Target version: 0.1.0).
 * Write the Wiki (Target version: 0.1.0).
