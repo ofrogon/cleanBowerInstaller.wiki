@@ -27,7 +27,7 @@ Format:
 `"<extension>": "<folder>"` or
 `"<ext1, ext2, ...>": "<folder>"`
 
-For exemple, see any of the exemples in the [exemple]() section.
+For exemple, see any of the exemples in the [exemple](https://github.com/ofrogon/cleanBowerInstaller/wiki/Exemples) section.
 
 ## The option section
 These elements can be set in the cInstall>option section of the *bower.json* file.
@@ -49,14 +49,14 @@ In this section, you will need to list all of the library you want clean-bower-i
 #### Use of patrn to spacify the files you want
 The tool clean-bower-installer use the lib [Glob](https://github.com/isaacs/node-glob), so you can specify paterns as <file source> or <file name> to englobe multiple files.
 
-See the [Glob documentation](https://github.com/isaacs/node-glob) for help on how to use paterns or see [that exemple]() for a quick look on the use of patern.
+See the [Glob documentation](https://github.com/isaacs/node-glob) for help on how to use paterns or see [that exemple](https://github.com/ofrogon/cleanBowerInstaller/wiki/Exemples#with-some-option) for a quick look on the use of patern.
 
 #### Use a specific folder for the file
 You can specify a specific folder for a fle listed in you library by adding after his name the character **#**. This folder can be:
 * Relative to his normal path. ex: `<fileName>#<relativePath>`
 * Relative from the "default" folder (or the root folder if no default folder his specified) usig a "/" after the **#** character. ex: `<fileName>#/<relativePath>`
 
-See [that exemple]() for a look on this ability.
+See [that exemple](https://github.com/ofrogon/cleanBowerInstaller/wiki/Exemples#specifying-some-global-and-relative-path) for a look on this ability.
 
 **Note:** You can always use "../" like in any command line to go to the parent folder.
 
@@ -68,6 +68,6 @@ To ignore some files that a pattern include, you can specifies the files you wan
 For example, see [Specifying files to ignore](#SFTI) in the Examples section.
 
 ### Exemple
-See the [exemple page]() for exemple of this section.
+See the [exemple page](https://github.com/ofrogon/cleanBowerInstaller/wiki/Exemples) for exemple of this section.
 
 
