@@ -1,0 +1,73 @@
+1. The main section you need to add to your bower.json file his **cInstall**
+2. Then you have to add the section **source** and optionnaly **folder** and **option** sub-sections under cInstall.
+
+This will look like this:
+```
+{
+    <bower stuff>
+    "cInstall": {
+        "folder": {
+            <optionnal section>
+        },
+        "option": {
+            <optionnal section>
+        },
+        "source": {
+            <required section>
+        }
+    }
+}
+```
+## The folder section
+In this section you can specify a folder (relative to the default folder is specified) from where some file extension will be copied under.
+
+You can specified on or multiple extension, seperate by comma.
+
+Format:
+`"<extension>": "<folder>"` or
+`"<ext1, ext2, ...>": "<folder>"`
+
+For exemple, see any of the exemples in the [exemple]() section.
+
+## The option section
+These elements can be set in the cInstall>option section of the *bower.json* file.
+
+| Element           | Value to provide                                                      |
+|-------------------|-----------------------------------------------------------------------|
+| `default`         | Object. <br/> **Option 1**: `folder`, string, give there the folder from where you want all your files to be copied relative to. (default value: `.`)<br/> **Option 2**: `minFolder`, string, write here where you want all your minimized files version to be copied relative to. This folder will be use only if the module was executed with the `min > get` option at true.<br/>Ex: `option: {"folder": "public", "minFolder": "packages/prod/public"}` |
+| `min`             | Object. <br/> **Option 1**: `get`, boolean, if true get the minimise file version. <br/>**Option 2**: `rename`, boolean, if true rename the file as specified in the bower.json file. If `get` value is false, the value of `rename` will be ignored.<br/>**Option 3**: `ignoreExt`, array of string, each extensions list in this array will be ignored when the `min` option is use.<br/>*By default these two values are false.* <br/>Ex 1: `"min": {"get": true, "rename": false}` is the equivalent of the CLI `clean-bower-installer -m`<br/>Ex 2: `"min": {"get": true, "rename": true}` is the equivalent of the CLI `clean-bower-installer -M`<br/>Ex 3: `"min": {"ignoreExt": ["less"]}` can be use to ignore all less files when you use the `min` option.|
+| `verbose`         | Boolean (default value: **false**) <br/> Return more information from the tool execution. |
+
+## The source section
+In this section, you will need to list all of the library you want clean-bower-installer to copy. All of this in this format:
+```
+"<the library name>": {
+   "<file name>": "<where to find it in the bower library folder relativy to the folder using the same name as the library>"
+}
+```
+### The options
+#### Use of patrn to spacify the files you want
+The tool clean-bower-installer use the lib [Glob](https://github.com/isaacs/node-glob), so you can specify paterns as <file source> or <file name> to englobe multiple files.
+
+See the [Glob documentation](https://github.com/isaacs/node-glob) for help on how to use paterns or see [that exemple]() for a quick look on the use of patern.
+
+#### Use a specific folder for the file
+You can specify a specific folder for a fle listed in you library by adding after his name the character **#**. This folder can be:
+* Relative to his normal path. ex: `<fileName>#<relativePath>`
+* Relative from the "default" folder (or the root folder if no default folder his specified) usig a "/" after the **#** character. ex: `<fileName>#/<relativePath>`
+
+See [that exemple]() for a look on this ability.
+
+**Note:** You can always use "../" like in any command line to go to the parent folder.
+
+#### Ignore a file
+To ignore some files that a pattern include, you can specifies the files you want to ignore in the library file, listing the `!` symbol and pass it a *string* or an *Array* with the files (or pattern) you want to ignore.
+
+**Important**: To ignore files, you can either list the path of the ignored files or you can use a pattern like `**/file.ext`.
+
+For example, see [Specifying files to ignore](#SFTI) in the Examples section.
+
+### Exemple
+See the [exemple page]() for exemple of this section.
+
+
