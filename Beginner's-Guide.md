@@ -1,8 +1,8 @@
 To start using clean-bower-installer in your project it is pretty easy.
 
-First, you need to have bower configured for you project. To help on "How configure bower", you can see the [official bower website](http://bower.io/).
-Second, you wil need to add the clean-bower-installer section in your bower.json file.
-Third, you need to call the tool.
+1. First, you need to have bower configured for you project. To help on "How configure bower", you can see the [official bower website](http://bower.io/).
+2. Second, you wil need to add the clean-bower-installer section in your bower.json file.
+3. Third, you need to call the tool.
 
 # Add the clean-bower-installer section in the bower.json file.
 
