@@ -11,4 +11,4 @@ This tool allows you to install bower dependencies without including the entire 
 * How use the tool using command line (cli) *(TODO)*
 * How use the tool using the Programmatic API *(TODO)*
 
-* Release notes
+* [Release notes](https://github.com/ofrogon/cleanBowerInstaller/wiki/Release-notes)
