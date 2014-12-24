@@ -40,9 +40,9 @@ What you will need to add is the **cInstall** section. Then, the file will look 
 ```
 
 In the **cInstall** section, you can add X sections:
-* **folder**(optionnal): Where you can specify in wich folder each file type will be copy. For help and exemples on the folder section click [here]().
-* **option**(optionnal): Where you can setup options for the tool. For help and exemples on the option section click [here]().
-* **source**: Where you specify which files you want to copy and where you want to copy it. For help and exemples on the source section click [here]().
+* **folder**(optionnal): Where you can specify in wich folder each file type will be copy. For help and exemples on the folder section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-folder-section).
+* **option**(optionnal): Where you can setup options for the tool. For help and exemples on the option section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-option-section).
+* **source**: Where you specify which files you want to copy and where you want to copy it. For help and exemples on the source section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-source-section).
 
 So now, your bower.json file will contain at least the cInstall section and the source sub-section. For exemple here we will imagine that you have configure it to install Bootstrap with his pre-compiled sources files:
 ```
@@ -98,14 +98,14 @@ At this step, all the hard work have already been done and you have a choice, ru
 ## Run using the command line
 This option allow you to use this tool in the must easy way. You will be able to call the tool using the command `clean-bower-instaler` from your terminal and optionnaly pass him somes arguments (to use it using the command line, we recommend to have install the tool using the global option `npm install -g clean-bower-installer`).
 
-For information on the use of the tool in the command line, click [here]().
+For information on the use of the tool in the command line, click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/CLI-use).
 
 The command line use will execute and return some messages and state (0 for success, 1 for an error) at the end.
 
 ## Run using the API
 This option give you more control on the execution of the tool, but will require more time to configure.
 
-For information on the use of the tool in the API, click [here]().
+For information on the use of the tool from the API, click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/API-use).
 
 **In summary**: Each API method were each methods are either synchronous or asynchronous. 
 * The synchronous method were like all normal synchronous mthods.
