@@ -1,5 +1,3 @@
-# CLI use
-
 ## How to run it
 From the folder where your bower.json file is, run this command:
 ```
