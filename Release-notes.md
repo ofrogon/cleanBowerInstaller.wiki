@@ -35,6 +35,7 @@
 ## 0.0.8 - Alpha 8
 * Add option `removeAfter` to delete the bower_components folder after the tool execution.
 
-# Incoming
-* Add test for the tool (Target version: 0.1.0).
-* Write the Wiki (Target version: 0.1.0).
+## 0.1.0 - Beta 1
+* Add new tests
+* Complete the wiki
+* Bug fix
