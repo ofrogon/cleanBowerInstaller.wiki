@@ -32,8 +32,9 @@
 * Now, the CLI commands call the API ones.
 * Add some test for the default tool actions.
 
+## 0.0.8 - Alpha 8
+* Add option `removeAfter` to delete the bower_components folder after the tool execution.
+
 # Incoming
-* Option to remove the bower folder after use. (Target version: 0.0.8).
-* Asynchronous versions of the API methods (Target version: 0.0.9).
 * Add test for the tool (Target version: 0.1.0).
 * Write the Wiki (Target version: 0.1.0).
