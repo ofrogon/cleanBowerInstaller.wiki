@@ -40,8 +40,8 @@ What you will need to add is the **cInstall** section. Then, the file will look 
 ```
 
 In the **cInstall** section, you can add X sections:
-* **folder**(optionnal): Where you can specify in which folder each file type will be copy. For help and examples on the folder section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-folder-section).
-* **option**(optionnal): Where you can setup options for the tool. For help and examples on the option section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-option-section).
+* **folder**(optional): Where you can specify in which folder each file type will be copy. For help and examples on the folder section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-folder-section).
+* **option**(optional): Where you can setup options for the tool. For help and examples on the option section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-option-section).
 * **source**: Where you specify which files you want to copy and where you want to copy it. For help and examples on the source section click [here](https://github.com/ofrogon/cleanBowerInstaller/wiki/What-to-add-in-the-bower.json-file#the-source-section).
 
 So now, your bower.json file will contain at least the cInstall section and the source sub-section. For example here we will imagine that you have configured it to install Bootstrap with his pre-compiled sources files:
