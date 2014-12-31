@@ -39,3 +39,9 @@
 * Add new tests
 * Complete the wiki
 * Bug fix
+
+## 0.1.1 - Beta 2
+* Bug fixes: Error in the execution of the command "automatic".
+* Bug fixes: Error when execute the tool using CLI.
+* Bug fixes: Error when executing the command "automatic" or "install" two times in a row.
+* Bug fixes: Repair bug with option bower in CLI.
