@@ -29,10 +29,10 @@ You can use the next object to overwrite the configuration in the bower.json fil
 ```
 
 ## API function return
-All these method use "q", then they return promise. So you can use `.then()`, `.finally()`, `.done()`. See the [q documentation](https://github.com/kriskowal/q/wiki/API-Reference#promise-methods) for more details about the use of promise.
+All these methods used "q", then they return promise. So you can use `.then()`, `.finally()`, `.done()`. See the [q documentation](https://github.com/kriskowal/q/wiki/API-Reference#promise-methods) for more details about the use of promise.
 
 ## Examples
-For more examples about the use of the API or the CLI, look at the [test/test.js](https://github.com/ofrogon/cleanBowerInstaller/blob/master/test/test.js) file.
+For more examples of the use of the API or the CLI, look at the [test/test.js](https://github.com/ofrogon/cleanBowerInstaller/blob/master/test/test.js) file.
 ```
 var cbi = require("../bin/clean-bower-installer");
 
@@ -42,11 +42,11 @@ cbi.automatic({cwd: "some/folder/path/relative"}).then(
         // On success
     },
     function (err) {
-        // On error
+        // On errors
     }
 );
 
-/* Ex. 2: Run the API command "update" and call a method on either, the fulfilment or rejection of the 
+/* Ex. 2: Run the API command "update" and call a method on either, the fulfillment or rejection of the 
 method */
 cbi.update().finally(
     function() {
