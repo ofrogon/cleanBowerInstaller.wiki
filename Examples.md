@@ -168,7 +168,7 @@ public
 ```
 
 -----
-## Real example (from: [uCtrl website](https://github.com/uCtrl/Website))
+## Real use case (from: [uCtrl website](https://github.com/uCtrl/Website))
 ```
 {
     "name": "uCtrl-Website",
